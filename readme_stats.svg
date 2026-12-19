@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">AFCMS' GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 217, Total Commits  : 18822, Total PRs: 292, Total Issues: 834, Contributed to (last year): 54</desc>
+        <desc id="descId">Total Stars Earned: 217, Total Commits  : 18824, Total PRs: 292, Total Issues: 834, Contributed to (last year): 54</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 20.328931787889523;
+        stroke-dashoffset: 20.32893166267449;
       }
     }
   
